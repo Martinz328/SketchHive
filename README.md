@@ -6,14 +6,14 @@ SketchHive is a high-performance, real-time collaborative whiteboard application
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 SketchHive transforms the traditional brainstorming process into a dynamic, digital experience. Built with a focus on speed, reliability, and intuitive UX, it provides a seamless canvas for creative teams to collaborate in real-time.
 
-### 🔴 The Problem
+###  The Problem
 In a world of remote work, teams often lose the "magic" of a physical whiteboard. Existing digital solutions are either too complex, lack true real-time synchronization, or don't offer a clean way to organize collaborative assets within professional organizations.
 
-### ✅ The Solution
+###  The Solution
 SketchHive offers a "zero-friction" collaborative environment. It combines the simplicity of a physical whiteboard with the power of modern cloud technology.
 - **Instant Collaboration**: See what your team is doing exactly as they do it.
 - **Organized Creativity**: Manage boards by organization, ensuring the right people have access to the right ideas.
@@ -21,7 +21,7 @@ SketchHive offers a "zero-friction" collaborative environment. It combines the s
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 SketchHive is built using the most modern and robust tools in the web development ecosystem:
 
@@ -35,7 +35,7 @@ SketchHive is built using the most modern and robust tools in the web developmen
 
 ---
 
-## ✨ Features That Matter
+##  Features That Matter
 
 - **Real-time Presence**: Interactive cursors and live participant avatars.
 - **Advanced Canvas**: Support for freehand drawing, geometric shapes, text blocks, and sticky notes.
@@ -57,7 +57,7 @@ SketchHive is built using the most modern and robust tools in the web developmen
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/aliasgarjhalodwala/SketchHive.git
+   git clone https://github.com/Martinz328/SketchHive.git
    cd SketchHive
    ```
 
@@ -100,4 +100,3 @@ SketchHive is built using the most modern and robust tools in the web developmen
 
 ---
 
-Built with ❤️ by [Aliasgar Jhalodwala](https://github.com/aliasgarjhalodwala)
