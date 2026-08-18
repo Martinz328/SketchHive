@@ -1,7 +1,7 @@
 export default {
 	providers: [
 		{
-			domain: "https://champion-tick-36.clerk.accounts.dev",
+			domain: "https://many-marmot-78.clerk.accounts.dev",
 			applicationID: "convex",
 		},
 	],
